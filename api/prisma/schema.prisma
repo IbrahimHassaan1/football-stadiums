@@ -1,0 +1,25 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model Stadium {
+  id        Int      @id @default(autoincrement())
+  name      String
+  city      String
+  country   String
+  capacity  Int?
+  builtYear Int?
+  surface   String?
+  lat       Float
+  lng       Float
+  imageUrl  String?
+  description String?
+  description_es String?
+  description_fr String?
+  description_zh String?
+}

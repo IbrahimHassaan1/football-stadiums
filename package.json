@@ -1,0 +1,24 @@
+{
+  "name": "football-stadiums",
+  "private": true,
+  "version": "0.1.0",
+  "workspaces": [
+    "api",
+    "web",
+    "mobile",
+    "shared",
+    "scripts",
+    "terraform"
+  ],
+  "scripts": {
+    "dev:web": "pnpm -C web dev",
+    "dev:mobile": "pnpm -C mobile start",
+    "dev:api": "pnpm -C api dev",
+    "ingest": "pnpm -C scripts node ingest.js",
+    "test": "jest",
+    "lint": "eslint . --ext .ts,.js"
+  },
+  "devDependencies": {
+    "typescript": "^5.4.5"
+  }
+}

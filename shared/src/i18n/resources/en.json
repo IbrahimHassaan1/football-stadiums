@@ -1,0 +1,10 @@
+{
+  "appTitle": "World Football Stadiums",
+  "loading": "Loading...",
+  "error": "Error",
+  "notFound": "Stadium not found.",
+  "description": "Description",
+  "capacity": "Capacity",
+  "searchPlaceholder": "Search stadiums...",
+  "language": "Language"
+}
